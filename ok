@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Thanh toán</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#f5f5f5;
+    text-align:center;
+    padding-top:50px;
+}
+
+.box{
+    background:white;
+    width:350px;
+    margin:auto;
+    padding:30px;
+    border-radius:15px;
+}
+
+button{
+    background:#d82d8b;
+    color:white;
+    border:0;
+    padding:15px 30px;
+    border-radius:10px;
+    font-size:16px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="box">
+
+<h2>THANH TOÁN</h2>
+
+<p>Mã đơn: <b>TEST001</b></p>
+
+<p>Số tiền:</p>
+
+<h1>100.000đ</h1>
+
+
+<a href="https://payment.momo.vn/v2/gateway/pay?t=TU9NTzRPV00yMDIwMDUwN3wwMU9QMjYwNzk1NTk5MjczRDE4&s=c2d65edf48bbbe2ff2457bcb5d21abf2523f9290321c4a48b675f0bf844d2d22">
+
+<button>
+Thanh toán MoMo
+</button>
+
+</a>
+
+
+</div>
+
+
+</body>
+</html>
